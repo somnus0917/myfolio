@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://blog.somnus.wiki/sitemap.xml
+Sitemap: https://saulchen.cn/sitemap.xml

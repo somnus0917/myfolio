@@ -1,4 +1,4 @@
-base_url = "https://somnus.wiki"
+base_url = "https://saulchen.cn"
 title = "Lei Chen"
 description = "Personal academic homepage of Lei Chen."
 default_language = "en"
@@ -20,7 +20,7 @@ include_content = true
 author = "Lei Chen"
 first_name = "Lei"
 last_name = "Chen"
-email = "mailme@somnus.wiki"
+email = "mailme@saulchen.cn"
 profile_image = "/assets/img/prof_pic.jpg"
 keywords = "artificial intelligence, computer vision, stereo matching, efficient deep learning, multimodal perception, large language models, rag"
 
@@ -46,7 +46,7 @@ url = "/repositories/"
 
 [[extra.socials]]
 name = "Email"
-url = "mailto:mailme@somnus.wiki"
+url = "mailto:mailme@saulchen.cn"
 
 [[extra.socials]]
 name = "GitHub"
