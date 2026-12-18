@@ -7,7 +7,7 @@ template = "page.html"
 ## Lei Chen
 
 Incoming M.S. Student in Artificial Intelligence  
-China · [mailme@saulchen.cn](mailto:mailme@saulchen.cn) · [GitHub](https://github.com/somnus0917)
+China · [mailme@saulchen.com](mailto:mailme@saulchen.com) · [GitHub](https://github.com/somnus0917)
 
 Incoming M.S. student at UCAS / Institute of Computing Technology, interested in efficient deep learning, stereo vision, Rust, and large language models.
 

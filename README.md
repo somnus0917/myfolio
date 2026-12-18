@@ -1,6 +1,6 @@
 # Lei Chen Personal Homepage
 
-This repository contains the source for [saulchen.cn](https://saulchen.cn), built with [Zola](https://www.getzola.org/), Tera templates, and SCSS.
+This repository contains the source for [saulchen.com](https://saulchen.com), built with [Zola](https://www.getzola.org/), Tera templates, and SCSS.
 
 ## Local Development
 

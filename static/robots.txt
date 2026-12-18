@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://saulchen.cn/sitemap.xml
+Sitemap: https://saulchen.com/sitemap.xml
